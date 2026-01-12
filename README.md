@@ -293,8 +293,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Bhawesh Verma**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Twitter: [@yourhandle](https://twitter.com/yourhandle)
+- GitHub: [@bhaweshverma50](https://github.com/bhaweshverma50)
+- Twitter: [@binaryBits101](https://x.com/binaryBits101)
 
 ---
 
