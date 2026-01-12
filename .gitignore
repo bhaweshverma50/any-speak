@@ -1,0 +1,86 @@
+# Xcode
+#
+# gitignore contributors: remember to update Global Business Insight Xcode Ignore file
+# to exclude files that you want to have ignored on every project.
+
+## User settings
+xcuserdata/
+
+## Compatibility with Xcode 8 and earlier (Xcode 8+ auto-generates this)
+*.xcscmblueprint
+*.xccheckout
+
+## Compatibility with Xcode 3 and 4
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+## Xcode auto-generated files
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.xcuserstate
+*.xcworkspace
+!default.xcworkspace
+
+## Build generated
+build/
+DerivedData/
+
+## Various settings
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+## Other
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+.swiftpm/
+
+# CocoaPods
+Pods/
+*.xcworkspace
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code Injection
+iOSInjectionProject/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets (if any)
+*.env
+.env.*
+Secrets.swift
